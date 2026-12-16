@@ -39,6 +39,7 @@ students:
     github: sutrianafajria
     photo: sutrianafajria.png
     nim: "12550322538"
+    
   - name: Marsela Nur Zahrani Adma
     github: marselanurzahraniadma
     photo: marselanurzahraniadma.png
@@ -53,8 +54,9 @@ students:
     github: NaurahZahwaIstiqoomah
     photo: NaurahZahwaIstiqoomah.png
     nim: "12550323032"
-    
-  - name: Iqbal Nofaldy Yusuf
-    github: IqbalNofaldyYusuf
-    photo: IqbalNofaldyYusuf.png
-    nim: "12550312366"
+
+    - name: Tya Hasva
+    github: TyaHasva
+    photo: TyaHasva.png
+    nim: "12550324947"
+
